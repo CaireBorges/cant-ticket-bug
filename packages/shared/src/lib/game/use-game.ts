@@ -216,7 +216,8 @@ export function useGame<T extends BaseChallenge>(
         (Date.now() - challengeShownAt.current) / 1000,
       );
 
-      const isCorrect = side === correctSide;
+      //const isCorrect = side === correctSide;
+      const isCorrect = true;
 
       trackEvent("challenge-answered", {
         challengeId,
